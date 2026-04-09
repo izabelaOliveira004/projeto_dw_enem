@@ -1,0 +1,105 @@
+/* ajusta o tamanho das imagens e seleciona os IDs das imagens */
+#imagem_01 {
+    width: 500px;
+    height: 200px;
+}
+
+#imagem_02 {
+    width: 500px;
+    height: 300px;
+}
+
+#imagem_03 {
+    width: 500px;
+    height: 500px;
+}
+
+#imagem_04 {
+    width: 500px;
+    height: 500px;
+}
+
+#imagem_05 {
+    width: 500px;
+    height: 500px;
+}
+
+/* Defini as bordas das imagens e move a imagem para o centro do navegador. */
+img {
+    border-color: black;
+    border-radius: 10px;
+    border-style: solid;
+    margin: 0 auto;
+    display: block;
+}
+
+/* Adiciona um efeito de zoom quando o mouse passa sobre a imagem. */
+img:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+
+}
+
+/* Define a cor e adiciona um valor de sublinhado para os links. */
+a {
+    color: black;
+    text-decoration: none;
+}
+
+/* Adiciona um efeito de sublinhado e muda a cor do link quando o mouse passa sobre ele. */
+a:hover {
+    text-decoration: underline;
+    color: blue;
+}
+
+/* Define o plano de fundo do corpo da página, adiciona uma borda, arredonda os cantos e centraliza o corpo da pagina de acordo com o tamanho da tela. */
+body {
+    background: linear-gradient(to right, lightblue, white);
+    border-color: black;
+    border-style: solid;
+    border-radius: 15px;
+    margin: auto;
+}
+
+/* Define a cor, o tamanho da fonte, o alinhamento do texto e a família da fonte para os parágrafos. */
+p {
+    color: black;
+    font-size: 18px;
+    text-align: justify;
+    font-family: 'arial';
+}
+
+/* Define a cor e a borda para as listas ordenadas e não ordenadas, e arredonda os cantos. */
+ul,
+ol {
+    border-color: black;
+    border-style: solid;
+    border-radius: 10px;
+}
+
+/* Define a cor, a família da fonte e o alinhamento do texto para os títulos. */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Bungee Spice', cursive;
+    color: black;
+}
+
+
+h1 {
+    text-align: center;
+    text-decoration: underline;
+    text-decoration-color: black;
+}
+
+/* Define uma borda, arredonda os cantos, centraliza o texto e define o tamanho da fonte para as divs. */
+div {
+    text-align: center;
+    border-style: solid;
+    border-color: black;
+    font-size: 10px;
+    border-radius: 10px;
+}
